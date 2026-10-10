@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Join Suika</title>
+    <link rel="stylesheet" href="/client/styles.css" />
+  </head>
+  <body class="phone">
+    <main class="phone-card">
+      <p class="eyebrow">Phone capture</p>
+      <h1>Send an object</h1>
+      <p id="join-status" class="lede">Enter the 6-digit code from the game screen.</p>
+      <form id="join-form">
+        <label for="code">Session code</label>
+        <input id="code" name="code" inputmode="numeric" autocomplete="one-time-code" maxlength="6" pattern="[0-9]{6}" placeholder="000000" />
+        <button id="join" type="submit">Join session</button>
+      </form>
+      <p id="join-error" class="error hidden"></p>
+      <div id="camera" class="hidden">
+        <label class="capture" for="photo">Photograph object</label>
+        <input id="photo" type="file" accept="image/*" capture="environment" />
+        <p id="upload-status" class="lede"></p>
+      </div>
+    </main>
+    <script type="module" src="/client/phone.js"></script>
+  </body>
+</html>
