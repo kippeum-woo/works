@@ -1,0 +1,19 @@
+{
+  "name": "suika-cutouts",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server/start.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@imgly/background-removal-node": "^1.4.5",
+    "matter-js": "^0.20.0",
+    "poly-decomp": "^0.3.0",
+    "qrcode": "^1.5.4"
+  },
+  "allowScripts": {
+    "onnxruntime-node@1.17.3": true,
+    "sharp@0.32.6": true
+  }
+}

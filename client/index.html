@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>The Fall</title>
+    <link rel="stylesheet" href="/client/styles.css" />
+  </head>
+  <body>
+    <header class="top">
+      <div>
+        <p class="eyebrow">Drop and merge</p>
+        <h1>The Fall</h1>
+      </div>
+      <p class="score">Score <strong id="score">0</strong></p>
+    </header>
+    <main>
+      <section class="board-wrap">
+        <canvas id="board" width="380" height="560" aria-label="Game board"></canvas>
+        <div id="game-over" class="overlay hidden">
+          <p>Pile overflowed</p>
+          <p class="final">Final score <strong id="final-score">0</strong></p>
+          <button id="restart" type="button">Restart</button>
+          <button id="change-pieces" type="button" class="ghost">Change pieces</button>
+        </div>
+      </section>
+      <aside id="panel"></aside>
+    </main>
+    <script src="/vendor/decomp.js"></script>
+    <script src="/vendor/matter.js"></script>
+    <script type="module" src="/client/main.js"></script>
+  </body>
+</html>
