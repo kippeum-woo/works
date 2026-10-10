@@ -1,0 +1,14 @@
+{
+  "name": "suika-cutouts",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server/start.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "matter-js": "^0.20.0",
+    "poly-decomp": "^0.3.0",
+    "qrcode": "^1.5.4"
+  }
+}
